@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Blue Background Box -->
+    <path
+        android:fillColor="#1E40AF"
+        android:pathData="M0,0 h100 v100 h-100 z" />
+
+    <!-- "BVM" Text approximated as paths for simplicity and reliability -->
+    <!-- B -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,30 v40 h15 a5,5 0 0 0 0,-10 h-10 v-5 h10 a5,5 0 0 0 0,-10 h-10 v-15 z M25,35 h5 a2,2 0 0 1 0,4 h-5 z M25,49 h5 a2,2 0 0 1 0,4 h-5 z" />
+
+    <!-- V -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,30 L52,70 L59,30 h5 L55,75 h-6 L40,30 z" />
+
+    <!-- M -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M65,70 V30 h5 L75,50 L80,30 h5 V70 h-5 V40 L76,60 h-2 L70,40 V70 z" />
+
+</vector>

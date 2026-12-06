@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- BVM e.V. Branding Colors -->
+    <color name="bvm_teal">#0D9488</color>
+    <color name="bvm_teal_dark">#0F766E</color>
+    <color name="bvm_blue">#1E293B</color>
+    <color name="bvm_white">#FFFFFF</color>
+    <color name="bvm_background">#F8FAFC</color>
+    <color name="bvm_text_primary">#0F172A</color>
+    <color name="bvm_text_secondary">#64748B</color>
+
+    <!-- Generic Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
